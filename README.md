@@ -20,6 +20,7 @@ Results of 29 November 2026, 3 runs per model per test, scores frozen on 30 Nove
 - [Scoring and audit](#scoring-and-audit)
 - [Limits](#limits)
 - [Feedback](#feedback)
+- [Links](#links)
 - [Citation](#citation)
 - [Licenses](#licenses)
 
@@ -229,6 +230,15 @@ The pilots come from a first version of the search script and are not comparable
 ## Feedback
 
 Open an issue for a scoring dispute, a better ruling, or a rerun with different results, with the run, the question, and the reasoning.
+
+## Links
+
+- **Articles:** Article 1 [PENDING: link to article 1] and Article 2 [PENDING: link to article 2] on LinkedIn.
+- **The idea:** [Andrej Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy), 17 October 2025.
+- **The test topic:** the [Inkling 2 Mini release page](https://thinkingmachines.ai/news/inkling-2-mini/) and the [Ollama v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17).
+- **Scoring:** the key, every score, and every ruling in [SCORING.md](SCORING.md).
+- **Discussion on X:** [PENDING: link to X thread]
+- **Author:** [AIArpi on GitHub](https://github.com/AIArpi).
 
 ## Citation
 
