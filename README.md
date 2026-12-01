@@ -2,7 +2,7 @@
 
 A small language model (SLM) on a laptop against 3 frontier models, on a topic newer than all 4: a hobby-scale test of Andrej Karpathy's cognitive core idea.
 
-**Article 1:** [Karpathy says an LLM's intelligence is small and its memory is huge: my test agrees with him, for now](https://www.linkedin.com/pulse/karpathy-says-llms-intelligence-small-its-memory-huge-arpad-bihami-qnlwf)) | **Article 2:** [PENDING: link to article 2] | [Scoring](SCORING.md) | [Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy)
+**Article 1:** [Karpathy says an LLM's intelligence is small and its memory is huge: my test agrees with him, for now](https://www.linkedin.com/pulse/karpathy-says-llms-intelligence-small-its-memory-huge-arpad-bihami-qnlwf) | **Article 2:** [PENDING: link to article 2] | [Scoring](SCORING.md) | [Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy)
 
 ![Results overview: average score per model with facts supplied and with facts searched](images/results_overview.png)
 
