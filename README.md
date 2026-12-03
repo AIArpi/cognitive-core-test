@@ -2,7 +2,7 @@
 
 A small language model (SLM) on a laptop against 3 frontier models, on a topic newer than all 4: a hobby-scale test of Andrej Karpathy's cognitive core idea.
 
-**Article 1:** [Karpathy says an LLM's intelligence is small and its memory is huge: my test agrees with him, for now](https://www.linkedin.com/pulse/karpathy-says-llms-intelligence-small-its-memory-huge-arpad-bihami-qnlwf) | **Article 2:** [PENDING: link to article 2] | [Scoring](SCORING.md) | [Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy)
+**Article 1:** [Karpathy says an LLM's intelligence is small and its memory is huge: my test agrees with him, for now](https://www.linkedin.com/pulse/karpathy-says-llms-intelligence-small-its-memory-huge-arpad-bihami-qnlwf) | **Article 2:** [An SLM on a laptop looks up its own facts: the ability is there, the reliability is not](https://www.linkedin.com/pulse/slm-laptop-looks-up-its-own-facts-ability-reliability-arpad-bihami-4ea9f) | [Scoring](SCORING.md) | [Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy)
 
 ![Results overview: average score per model with facts supplied and with facts searched](images/results_overview.png)
 
@@ -233,11 +233,11 @@ Open an issue for a scoring dispute, a better ruling, or a rerun with different 
 
 ## Links
 
-- **Articles:** Article 1 [PENDING: link to article 1] and Article 2 [PENDING: link to article 2] on LinkedIn.
+- **Articles:** Article 1 [Karpathy says an LLM's intelligence is small and its memory is huge: my test agrees with him, for now](https://www.linkedin.com/pulse/karpathy-says-llms-intelligence-small-its-memory-huge-arpad-bihami-qnlwf) and Article 2 [An SLM on a laptop looks up its own facts: the ability is there, the reliability is not](https://www.linkedin.com/pulse/slm-laptop-looks-up-its-own-facts-ability-reliability-arpad-bihami-4ea9f) on LinkedIn.
 - **The idea:** [Andrej Karpathy on the Dwarkesh Podcast](https://www.dwarkesh.com/p/andrej-karpathy), 17 October 2025.
 - **The test topic:** the [Inkling 2 Mini release page](https://thinkingmachines.ai/news/inkling-2-mini/) and the [Ollama v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17).
 - **Scoring:** the key, every score, and every ruling in [SCORING.md](SCORING.md).
-- **Discussion on X:** [PENDING: link to X thread]
+- **Discussion on X:** [Arpad Bihami (@Arpad_Bihami) / X](https://x.com/Arpad_Bihami)
 - **Author:** [AIArpi on GitHub](https://github.com/AIArpi).
 
 ## Citation
