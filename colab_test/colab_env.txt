@@ -1,0 +1,16 @@
+NVIDIA A100-SXM4-40GB, 40960
+
+ollama version is 0.40.21
+
+NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen3.5:4b    d8b0f5e9760c    4.2 GB    100% GPU     32768      llamacpp    4 minutes from now
+
+NAME            ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+bonsai-2:27b    f3c4f4208659    10 GB     100% GPU     32768      llamacpp    4 minutes from now    
+qwen3.5:4b      d8b0f5e9760c    4.2 GB    100% GPU     32768      llamacpp    2 minutes from now
+
+NAME                ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen3.8:27b-q8_0    8f5fb6b71ea0    29 GB    100% GPU     32768      llamacpp    4 minutes from now
+
+NAME                    ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen4:35b-a3b-q4_K_M    2590105c1e3f    22 GB    100% GPU     32768      llamacpp    4 minutes from now
